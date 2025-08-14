@@ -1,0 +1,2 @@
+usrname=saru
+password=123
